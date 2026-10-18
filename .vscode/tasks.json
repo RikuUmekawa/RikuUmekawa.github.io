@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Website: build offline",
+      "type": "shell",
+      "command": "python scripts/build_site.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Website: refresh public data",
+      "type": "shell",
+      "command": "python scripts/site_data.py refresh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Website: preview",
+      "type": "shell",
+      "command": "python scripts/preview_site.py",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

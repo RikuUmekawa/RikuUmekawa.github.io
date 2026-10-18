@@ -1,0 +1,11 @@
+---
+title: "CV"
+---
+
+{{< include content/sidebar-ja.md >}}
+
+<div class="language-switch" role="group" aria-label="言語切替"><span aria-current="page">日本語</span><a href="/en/cv.html" lang="en">English</a></div>
+
+[PDF版をダウンロード](downloads/cv-ja.pdf)
+
+{{< include generated/cv-ja-body.md >}}

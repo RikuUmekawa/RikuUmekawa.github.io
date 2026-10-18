@@ -1,0 +1,15 @@
+---
+title: "研究内容"
+---
+
+{{< include content/sidebar-ja.md >}}
+
+<div class="language-switch" role="group" aria-label="言語切替"><span aria-current="page">日本語</span><a href="/en/research.html" lang="en">English</a></div>
+
+{{< include content/research-ja.md >}}
+
+## 研究キーワード
+
+{{< include generated/keywords-ja.md >}}
+
+詳細は[researchmap](https://researchmap.jp/r.umekawa)をご覧ください。

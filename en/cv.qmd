@@ -1,0 +1,12 @@
+---
+title: "CV"
+lang: en
+---
+
+{{< include ../content/sidebar-en.md >}}
+
+<div class="language-switch" role="group" aria-label="Language"><a href="/cv.html" lang="ja">日本語</a><span aria-current="page">English</span></div>
+
+[Download PDF](../downloads/cv-en.pdf)
+
+{{< include ../generated/cv-en-body.md >}}

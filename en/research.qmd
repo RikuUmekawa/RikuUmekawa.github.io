@@ -1,0 +1,16 @@
+---
+title: "Research"
+lang: en
+---
+
+{{< include ../content/sidebar-en.md >}}
+
+<div class="language-switch" role="group" aria-label="Language"><a href="/research.html" lang="ja">日本語</a><span aria-current="page">English</span></div>
+
+{{< include ../content/research-en.md >}}
+
+## Research interests
+
+{{< include ../generated/keywords-en.md >}}
+
+See [researchmap](https://researchmap.jp/r.umekawa) for the public research profile.

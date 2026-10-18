@@ -1,0 +1,11 @@
+---
+format:
+  typst:
+    mainfont: "Yu Gothic"
+    fontsize: 8.5pt
+    papersize: a4
+    keep-typ: true
+lang: ja
+---
+
+{{< include ../generated/cv-ja-pdf-body.md >}}

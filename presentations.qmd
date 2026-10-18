@@ -1,0 +1,11 @@
+---
+title: "学会発表"
+---
+
+{{< include content/sidebar-ja.md >}}
+
+<div class="language-switch" role="group" aria-label="言語切替"><span aria-current="page">日本語</span><a href="/en/presentations.html" lang="en">English</a></div>
+
+発表題名の言語によらず、公開発表一覧に題名のある全件を掲載しています。題名と著者表記は元データに従っています。
+
+{{< include generated/presentations-ja.md >}}

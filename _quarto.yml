@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/**
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - presentations.qmd
+    - funding.qmd
+    - cv.qmd
+    - en/index.qmd
+    - en/research.qmd
+    - en/publications.qmd
+    - en/presentations.qmd
+    - en/funding.qmd
+    - en/cv.qmd
+
+website:
+  title: "Riku UMEKAWA"
+  site-url: https://rikuumekawa.github.io/
+  description: "Research profile of Riku UMEKAWA / 梅川璃空（うめかわ りく）"
+  navbar:
+    background: white
+    right:
+      - text: "ORCID"
+        href: https://orcid.org/0009-0008-2677-4916
+      - text: "researchmap"
+        href: https://researchmap.jp/r.umekawa
+  search: false
+  page-footer:
+    center: "© Riku Umekawa"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
+    lang: ja
+
+execute:
+  freeze: false

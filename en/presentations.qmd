@@ -1,0 +1,12 @@
+---
+title: "Presentations"
+lang: en
+---
+
+{{< include ../content/sidebar-en.md >}}
+
+<div class="language-switch" role="group" aria-label="Language"><a href="/presentations.html" lang="ja">日本語</a><span aria-current="page">English</span></div>
+
+Only presentations whose original titles are in English are listed here, regardless of conference location.
+
+{{< include ../generated/presentations-en.md >}}

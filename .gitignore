@@ -1,0 +1,12 @@
+/.tools/
+/_site/
+**/.quarto/
+/pdf/*.pdf
+/pdf/*.typ
+/tmp/
+*.tmp
+__pycache__/
+
+**/*.quarto_ipynb
+
+/.quarto/

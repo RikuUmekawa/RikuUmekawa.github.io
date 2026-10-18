@@ -1,0 +1,12 @@
+---
+title: "Funding & Fellowships"
+lang: en
+---
+
+{{< include ../content/sidebar-en.md >}}
+
+<div class="language-switch" role="group" aria-label="Language"><a href="/funding.html" lang="ja">日本語</a><span aria-current="page">English</span></div>
+
+Based on public researchmap records.
+
+{{< include ../generated/funding-en.md >}}

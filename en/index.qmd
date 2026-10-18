@@ -1,0 +1,28 @@
+---
+title: "About"
+lang: en
+---
+
+{{< include ../content/sidebar-en.md >}}
+
+<div class="language-switch" role="group" aria-label="Language"><a href="/index.html" lang="ja">日本語</a><span aria-current="page">English</span></div>
+
+<div class="home-hero">
+<img class="home-portrait" src="../assets/images/umekawa_pic.png" alt="Portrait of Riku Umekawa" width="136" height="158">
+<div>
+<p class="eyebrow">Research profile</p>
+<h2 class="home-name">Riku UMEKAWA</h2>
+<p class="lead">Research on the development of visual perception.</p>
+</div>
+</div>
+
+
+{{< include ../content/about-en.md >}}
+
+{{< include ../generated/summary-en.md >}}
+
+<div class="quick-links">
+<a href="research.qmd">Research</a><a href="publications.qmd">Publications</a><a href="presentations.qmd">Presentations</a><a href="funding.qmd">Funding</a><a href="cv.qmd">CV</a>
+</div>
+
+{{< include ../generated/profile-en.md >}}

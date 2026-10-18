@@ -1,0 +1,515 @@
+{
+  "updated": "2026-10-01T06:24:17Z",
+  "profile": {
+    "name": {
+      "ja": "梅川璃空",
+      "en": "Riku Umekawa"
+    },
+    "name_kana": "ウメカワ リク",
+    "email": "umekawa.r1228@gmail.com",
+    "affiliations": [
+      {
+        "ja": "中央大学 · 大学院 博士課程（後期） 文学研究科 心理学専攻",
+        "en": "Chuo University · Graduate School(Doctoral Program) Graduate School of Letters"
+      },
+      {
+        "ja": "独立行政法人日本学術振興会",
+        "en": "Japan Society for the Promotion of Science"
+      }
+    ],
+    "degree": [
+      {
+        "date": "2026-03",
+        "ja": "修士(心理学) · 中央大学",
+        "en": "Master degree (Psychology) · Chuo University"
+      }
+    ],
+    "education": [
+      {
+        "from": "2026-04",
+        "to": "9999",
+        "ja": "中央大学 · 大学院 博士課程（後期）",
+        "en": "Chuo University · Graduate School(Doctoral Program)"
+      },
+      {
+        "from": "2024-04",
+        "to": "2026-03",
+        "ja": "中央大学 · 大学院 博士課程（前期）",
+        "en": "Chuo University · Graduate School(Master's Program)"
+      }
+    ],
+    "experience": [
+      {
+        "from": "2026-04",
+        "to": "9999",
+        "ja": "中央大学人文科学研究所 RA (人文科学研究所) · 中央大学",
+        "en": ""
+      },
+      {
+        "from": "2026-04",
+        "to": "9999",
+        "ja": "特別研究員DC1 · 独立行政法人日本学術振興会",
+        "en": "JSPS Research Fellow (DC1) · Japan Society for the Promotion of Science"
+      },
+      {
+        "from": "2024-04",
+        "to": "2025-03",
+        "ja": "中央大学文学部 TA (心理学特殊研究1・2) · 中央大学",
+        "en": ""
+      }
+    ],
+    "interests": {
+      "ja": [
+        "知覚",
+        "運動視",
+        "周辺視",
+        "乳児",
+        "発達"
+      ],
+      "en": [
+        "perception",
+        "motion perception",
+        "Peripheral vision",
+        "infant",
+        "development"
+      ]
+    },
+    "areas": {
+      "ja": [
+        "実験心理学",
+        "認知科学"
+      ],
+      "en": [
+        "Experimental psychology",
+        "Cognitive sciences"
+      ]
+    }
+  },
+  "publications": [
+    {
+      "title": "Do children see faces or a vase in Rubin’s vase?",
+      "year": "2026",
+      "journal": "Journal of Experimental Child Psychology",
+      "doi": "10.1016/j.jecp.2026.106471",
+      "authors": [
+        {
+          "given": "Riku",
+          "family": "Umekawa"
+        },
+        {
+          "given": "So",
+          "family": "Kanazawa"
+        },
+        {
+          "given": "Masami K.",
+          "family": "Yamaguchi"
+        }
+      ],
+      "volume": "266",
+      "issue": "",
+      "page": "106471"
+    },
+    {
+      "title": "Infant’s motion adaptation with animal motion",
+      "year": "2025",
+      "journal": "Infant Behavior and Development",
+      "doi": "10.1016/j.infbeh.2025.102052",
+      "authors": [
+        {
+          "given": "Riku",
+          "family": "Umekawa"
+        },
+        {
+          "given": "So",
+          "family": "Kanazawa"
+        },
+        {
+          "given": "Masami K.",
+          "family": "Yamaguchi"
+        }
+      ],
+      "volume": "79",
+      "issue": "",
+      "page": "102052"
+    },
+    {
+      "title": "Direction-selective adaptation from implied motion in infancy",
+      "year": "2024",
+      "journal": "Journal of Vision",
+      "doi": "10.1167/jov.24.8.7",
+      "authors": [
+        {
+          "given": "Riku",
+          "family": "Umekawa"
+        },
+        {
+          "given": "So",
+          "family": "Kanazawa"
+        },
+        {
+          "given": "Masami K.",
+          "family": "Yamaguchi"
+        }
+      ],
+      "volume": "24",
+      "issue": "8",
+      "page": "7"
+    }
+  ],
+  "presentations": [
+    {
+      "title": "児童におけるUniformity錯視知覚の発達",
+      "date": "2026-12-04",
+      "date_label": "2026年12月4日~6日",
+      "year": 2026,
+      "meeting": "日本基礎心理学会第45回大会",
+      "meeting_en": "The 45th Annual Meeting of the Japanese Psychonomic Society",
+      "venue": "中京大学名古屋キャンパス",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "乳児を対象とした機能的MRI計測による運動視と顔認知の選択的脳領域の特定―経過報告―",
+      "date": "2026-09-16",
+      "date_label": "2026年9月16日~18日",
+      "year": 2026,
+      "meeting": "日本視覚学会2026年夏季大会",
+      "meeting_en": "Vision Society of Japan Summer Meeting 2026",
+      "venue": "北九州国際会議場",
+      "authors": "梅川璃空、山口真美，マーティンセンマイケル誠，松田哲也，金沢創",
+      "english_title": false
+    },
+    {
+      "title": "The effects of background, face direction, and animal running postures on implied motion adaptation in infants",
+      "date": "2026-07-06",
+      "date_label": "2026年7月6日~9日",
+      "year": 2026,
+      "meeting": "XXV International Congress of Infant Studies",
+      "meeting_en": "XXV International Congress of Infant Studies",
+      "venue": "Panama city, Panama",
+      "authors": "Umekawa, R., Kanazawa, S., & Yamaguchi, M. K",
+      "english_title": true
+    },
+    {
+      "title": "乳児は立っている動物の向きから動きを感じるか？",
+      "date": "2026-06-06",
+      "date_label": "2026年6月6日~7日",
+      "year": 2026,
+      "meeting": "日本赤ちゃん学会第26回学術集会",
+      "meeting_en": "The Japanese Society of Baby Science 2026",
+      "venue": "ハイブ長岡",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "Early Emergence of Motion-Sensitive MT/V5 Responses: An fMRI Study in Awake 3-to-5-Month Old Infants",
+      "date": "2026-03-20",
+      "date_label": "2026年3月20日~21日",
+      "year": 2026,
+      "meeting": "第28回ヒト脳マッピング学会",
+      "meeting_en": "28th Annual Meeting of Japan Human Brain Mapping Society",
+      "venue": "アクリエひめじ",
+      "authors": "Riku Umekawa, Masami K Yamaguchi, Hikaru Nozawa, Michael Makoto Martinsen, Tetsuya Matsuda and So Kanazwa",
+      "english_title": true
+    },
+    {
+      "title": "眼球運動と言語報告を指標にしたImplied motion(IM)順応への倒立効果の検討",
+      "date": "2025-11-28",
+      "date_label": "2025年11月28日〜30日",
+      "year": 2025,
+      "meeting": "日本基礎心理学会第44回大会",
+      "meeting_en": "The 44th Annual Meeting of the Japanese Psychonomic Society",
+      "venue": "新潟大学駅南キャンパスときめいと・朱鷺メッセ 新潟コンベンションセンター",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "Implied motionに対する乳児の事象関連電位(ERP)",
+      "date": "2025-09-10",
+      "date_label": "2025年9月10日〜12日",
+      "year": 2025,
+      "meeting": "日本視覚学会2025年夏季大会",
+      "meeting_en": "Vision Society of Japan Summer Meeting 2025",
+      "venue": "岩手県教育会館",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "The inversion effect in implied motion of children",
+      "date": "2025-08-24",
+      "date_label": "2025年8月24日〜28日",
+      "year": 2025,
+      "meeting": "47th European Conference on Visual Perception",
+      "meeting_en": "47th European Conference on Visual Perception",
+      "venue": "Mainz, Germany",
+      "authors": "Umekawa, R., Kanazawa, S., & Yamaguchi, M. K",
+      "english_title": true
+    },
+    {
+      "title": "乳児は動いている動物の運動に順応するか？",
+      "date": "2025-08-21",
+      "date_label": "2025年8月21日〜23日",
+      "year": 2025,
+      "meeting": "日本赤ちゃん学会第25回学術集会",
+      "meeting_en": "The Japanese Society of Baby Science 2025",
+      "venue": "相模女子大学",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "Event-related potentials (ERP) to implied motion in infants",
+      "date": "2025-06-17",
+      "date_label": "2025年6月17日〜20日",
+      "year": 2025,
+      "meeting": "The Australasian Experimental Psychology Conference (EPC) and Asia Pacific Conference on Vision (APCV) are holding a joint meeting in 2025",
+      "meeting_en": "The Australasian Experimental Psychology Conference (EPC) and Asia Pacific Conference on Vision (APCV) are holding a joint meeting in 2025",
+      "venue": "the John Niland Scientia Building at UNSW Sydney, Kensington.",
+      "authors": "Umekawa, R., Kanazawa, S., & Yamaguchi, M. K",
+      "english_title": true
+    },
+    {
+      "title": "Measuring brain activity in awake infants using fMRI",
+      "date": "2025-03-07",
+      "date_label": "2025年3月7日~8日",
+      "year": 2025,
+      "meeting": "第27回ヒト脳マッピング学会",
+      "meeting_en": "27th Annual Meeting of Japan Human Brain Mapping Society",
+      "venue": "学術総合センター 一橋講堂 (",
+      "authors": "Umekawa, R., Yamaguchi, M.K., Matsuda, T., Osu, R., Nozawa, H., Sakuta, R., Inoue, T., Nakajima, Y., Kanazawa, S",
+      "english_title": true
+    },
+    {
+      "title": "乳児のImplied Motion順応におけるランダムドットのSN比の効果～眼球運動を指標として～",
+      "date": "2025-01-22",
+      "date_label": "2025年1月22日~24日",
+      "year": 2025,
+      "meeting": "日本視覚学会2025年冬季大会",
+      "meeting_en": "Vision Society of Japan Winter Meeting 2025",
+      "venue": "工学院大学新宿キャンパス",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "子どもの多義図形における図地分離の検討～ルビンの壺を用いて～",
+      "date": "2024-11-29",
+      "date_label": "2024年11月29日~12月1日",
+      "year": 2024,
+      "meeting": "日本基礎心理学会第43回大会",
+      "meeting_en": "The 43rd Annual Meeting of the Japanese Psychonomic Society",
+      "venue": "人間環境大学",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "Implied MotionとReal Motionによる乳児の運動残効の比較 ～OKN反応を指標として～",
+      "date": "2024-09-14",
+      "date_label": "2024年9月14日~16日",
+      "year": 2024,
+      "meeting": "日本視覚学会2024年夏季大会",
+      "meeting_en": "Vision Society of Japan Summer Meeting 2024",
+      "venue": "日本女子大学目白キャンパス",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "乳児のOKN反応の検討",
+      "date": "2024-08-24",
+      "date_label": "2024年8月24日~25日",
+      "year": 2024,
+      "meeting": "日本赤ちゃん学会第24回学術集会",
+      "meeting_en": "The Japanese Society of Baby Science 2024",
+      "venue": "東京大学伊藤国際学術研究センター",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "Which of the implied and apparent motions is generalized to real motion?",
+      "date": "2024-06-08",
+      "date_label": "2024年6月8日~11日",
+      "year": 2024,
+      "meeting": "XXIV International Congress of Infant Studies",
+      "meeting_en": "XXIV International Congress of Infant Studies",
+      "venue": "Glasgow, Scotland",
+      "authors": "Umekawa, R., Kanazawa, S., & Yamaguchi, M. K",
+      "english_title": true
+    },
+    {
+      "title": "Generalization of implied motion to real motion in infancy",
+      "date": "2024-05-17",
+      "date_label": "2024年5月17日~22日",
+      "year": 2024,
+      "meeting": "Vision Sciences Society 24th Annual Meeting",
+      "meeting_en": "Vision Sciences Society 24th Annual Meeting",
+      "venue": "St. Pete Beach, Florida",
+      "authors": "Umekawa, R., Kanazawa, S., & Yamaguchi, M. K",
+      "english_title": true
+    },
+    {
+      "title": "乳児におけるImplied Motionがランダムドット運動へのOKN反応に与える影響(2)",
+      "date": "2024-01-17",
+      "date_label": "2024年1月17日~19日",
+      "year": 2024,
+      "meeting": "日本視覚学会冬季大会",
+      "meeting_en": "Vision Society of Japan Winter Meeting 2024",
+      "venue": "工学院大学新宿キャンパス",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "乳児におけるImplied Motionのランダムドット運動への般化の検討 ~OKN反応を指標として~",
+      "date": "2023-12-01",
+      "date_label": "2023年12月1日~3日",
+      "year": 2023,
+      "meeting": "日本基礎心理学会第42回大会",
+      "meeting_en": "The 42nd Annual Meeting of the Japanese Psychonomic Society",
+      "venue": "豊橋技術科学大学",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    },
+    {
+      "title": "乳児におけるImplied Motionがランダムドット運動へのOKN反応に与える影響",
+      "date": "2023-09-18",
+      "date_label": "2023年9月18日~20日",
+      "year": 2023,
+      "meeting": "日本視覚学会夏季大会",
+      "meeting_en": "Vision Society of Japan Summer Meeting 2023",
+      "venue": "あわぎんホール：徳島県郷土文化会館",
+      "authors": "梅川璃空、金沢創、山口真美",
+      "english_title": false
+    }
+  ],
+  "projects": [
+    {
+      "from": "2026-04",
+      "to": "2029-03",
+      "title": {
+        "ja": "眼球運動と脳活動計測を用いたImplied motion知覚発達メカニズムの解明",
+        "en": "Developmental mechanisms of implied motion perception using eye movement, EEG and fMRI"
+      },
+      "system": {
+        "ja": "科学研究費助成事業 特別研究員奨励費",
+        "en": "Research Fellowships for Young Scientists"
+      },
+      "organization": {
+        "ja": "日本学術振興会",
+        "en": "Japan Society for the Promotion of Science"
+      }
+    },
+    {
+      "from": "2026-09",
+      "to": "2027-08",
+      "title": {
+        "ja": "機能的MRIを用いた生後まもない乳児の脳構造と脳内処理の発達過程の検討",
+        "en": "Investigation of the developmental process of brain structure and neural processing in newborn infants using functional MRI"
+      },
+      "system": {
+        "ja": "令和8年度 発達科学研究教育奨励賞",
+        "en": "Center of Developmental Education and Research Award"
+      },
+      "organization": {
+        "ja": "公益財団法人 発達科学研究教育センター",
+        "en": "CENTER OF DEVELOPMENTAL EDUCATION AND RESEARCH"
+      }
+    }
+  ],
+  "fellowships": [
+    {
+      "from": "2026-04",
+      "to": "9999",
+      "job": {
+        "ja": "特別研究員DC1",
+        "en": "JSPS Research Fellow (DC1)"
+      },
+      "organization": {
+        "ja": "独立行政法人日本学術振興会",
+        "en": "Japan Society for the Promotion of Science"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "date": "2026-07",
+      "name": {
+        "ja": "発表賞",
+        "en": "Presentation Award"
+      },
+      "organization": {
+        "ja": "日本赤ちゃん学会若手部会",
+        "en": ""
+      }
+    },
+    {
+      "date": "2026-04",
+      "name": {
+        "ja": "中央大学大学院給付奨学金",
+        "en": ""
+      },
+      "organization": {
+        "ja": "中央大学",
+        "en": ""
+      }
+    },
+    {
+      "date": "2025-06",
+      "name": {
+        "ja": "",
+        "en": "Awards for outstanding student presentations"
+      },
+      "organization": {
+        "ja": "",
+        "en": "Asia Pacific Conference on Vision (APCV)"
+      }
+    },
+    {
+      "date": "2025-04",
+      "name": {
+        "ja": "中央大学大学院給付奨学金",
+        "en": ""
+      },
+      "organization": {
+        "ja": "中央大学",
+        "en": ""
+      }
+    },
+    {
+      "date": "2025-03",
+      "name": {
+        "ja": "渋谷健一奨励賞",
+        "en": "Shibuya Kenichi Encouragement Award"
+      },
+      "organization": {
+        "ja": "中央大学",
+        "en": "Chuo University"
+      }
+    },
+    {
+      "date": "2024-08",
+      "name": {
+        "ja": "学生ポスター賞",
+        "en": ""
+      },
+      "organization": {
+        "ja": "日本赤ちゃん学会第24回学術集会",
+        "en": ""
+      }
+    },
+    {
+      "date": "2024-07",
+      "name": {
+        "ja": "",
+        "en": "Graduate Student Travel Awards"
+      },
+      "organization": {
+        "ja": "",
+        "en": "XXIV International Congress of Infant Studies"
+      }
+    }
+  ],
+  "notices": [],
+  "source_counts": {
+    "sheet_rows": 22,
+    "presentations": 20,
+    "english_presentations": 7,
+    "orcid_works": 3
+  }
+}

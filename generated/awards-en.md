@@ -1,0 +1,4 @@
+- 2026-07 — **Presentation Award**. 日本赤ちゃん学会若手部会.
+- 2025-06 — **Awards for outstanding student presentations**. Asia Pacific Conference on Vision (APCV).
+- 2025-03 — **Shibuya Kenichi Encouragement Award**. Chuo University.
+- 2024-07 — **Graduate Student Travel Awards**. XXIV International Congress of Infant Studies.

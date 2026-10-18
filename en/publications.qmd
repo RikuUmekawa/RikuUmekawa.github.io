@@ -1,0 +1,12 @@
+---
+title: "Publications"
+lang: en
+---
+
+{{< include ../content/sidebar-en.md >}}
+
+<div class="language-switch" role="group" aria-label="Language"><a href="/publications.html" lang="ja">日本語</a><span aria-current="page">English</span></div>
+
+This list is based on the public ORCID record.
+
+{{< include ../generated/publications-en.md >}}

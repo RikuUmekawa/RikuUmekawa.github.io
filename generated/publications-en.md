@@ -1,0 +1,3 @@
+- Umekawa, R., Kanazawa, S., & Yamaguchi, M. K. (2026). Do children see faces or a vase in Rubin’s vase? *Journal of Experimental Child Psychology, 266*, 106471. <https://doi.org/10.1016/j.jecp.2026.106471>
+- Umekawa, R., Kanazawa, S., & Yamaguchi, M. K. (2025). Infant’s motion adaptation with animal motion. *Infant Behavior and Development, 79*, 102052. <https://doi.org/10.1016/j.infbeh.2025.102052>
+- Umekawa, R., Kanazawa, S., & Yamaguchi, M. K. (2024). Direction-selective adaptation from implied motion in infancy. *Journal of Vision, 24*(8), 7. <https://doi.org/10.1167/jov.24.8.7>

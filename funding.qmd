@@ -1,0 +1,11 @@
+---
+title: "研究費・フェローシップ"
+---
+
+{{< include content/sidebar-ja.md >}}
+
+<div class="language-switch" role="group" aria-label="言語切替"><span aria-current="page">日本語</span><a href="/en/funding.html" lang="en">English</a></div>
+
+researchmapの公開情報に基づきます。
+
+{{< include generated/funding-ja.md >}}

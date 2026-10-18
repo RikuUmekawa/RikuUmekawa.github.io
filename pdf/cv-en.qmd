@@ -1,0 +1,11 @@
+---
+format:
+  typst:
+    mainfont: "Arial"
+    fontsize: 9pt
+    papersize: a4
+    keep-typ: true
+lang: en
+---
+
+{{< include ../generated/cv-en-body.md >}}

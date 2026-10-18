@@ -1,0 +1,11 @@
+---
+title: "論文"
+---
+
+{{< include content/sidebar-ja.md >}}
+
+<div class="language-switch" role="group" aria-label="言語切替"><span aria-current="page">日本語</span><a href="/en/publications.html" lang="en">English</a></div>
+
+ORCIDの公開業績から取得した一覧です。
+
+{{< include generated/publications-ja.md >}}

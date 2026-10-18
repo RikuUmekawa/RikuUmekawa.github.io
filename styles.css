@@ -1,0 +1,43 @@
+:root { --ink: #1d2b36; --muted: #596a75; --line: #dce5e8; --accent: #186b78; --accent-dark: #104e58; --sidebar: 224px; }
+body { color: var(--ink); background: #fff; font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", "Segoe UI", sans-serif; line-height: 1.8; padding-left: var(--sidebar); }
+.navbar { border-bottom: 1px solid var(--line); box-shadow: none; }
+.navbar-brand { font-size: 1rem; font-weight: 700; letter-spacing: .03em; }
+.navbar-nav a[href^="https://orcid.org/"]::before { content: ""; display: inline-block; width: 20px; height: 20px; margin-right: .35rem; vertical-align: -.22rem; background: url("assets/brands/orcid.svg") center / contain no-repeat; }
+.navbar-nav a[href^="https://researchmap.jp/"] { font-size: 0; }
+.navbar-nav a[href^="https://researchmap.jp/"]::before { content: ""; display: inline-block; width: 138px; height: 22px; vertical-align: middle; background: url("assets/brands/researchmap-logo.gif") center / contain no-repeat; }
+.site-sidebar { position: fixed; top: 65px; bottom: 0; left: 0; width: var(--sidebar); z-index: 990; display: flex; flex-direction: column; gap: .2rem; padding: 2rem 1rem 1.5rem 1.2rem; overflow-y: auto; background: #f7fafb; border-right: 1px solid var(--line); }
+.sidebar-label { color: var(--accent); font-size: .75rem; font-weight: 750; letter-spacing: .18em; margin: 0 0 .7rem .65rem; }
+.site-sidebar a { display: block; padding: .52rem .65rem; color: var(--ink); text-decoration: none; font-weight: 620; border-radius: 6px; line-height: 1.45; }
+.site-sidebar a:hover, .site-sidebar a:focus { color: var(--accent-dark); background: #e8f2f4; }
+.content { max-width: 930px; margin: 0 auto; padding-top: 1.4rem; padding-bottom: 4rem; }
+h1, h2 { letter-spacing: .015em; }
+h1 { font-size: clamp(1.9rem, 3vw, 2.6rem); font-weight: 680; margin-bottom: 1.2rem; }
+h2 { font-size: 1.45rem; margin-top: 2.6rem; padding-bottom: .28rem; border-bottom: 1px solid var(--line); }
+p, li { max-width: 82ch; }
+li { margin-bottom: .9rem; }
+a { color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .17em; }
+.eyebrow { color: var(--accent); font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; }
+.lead { font-size: 1.14rem; color: var(--muted); max-width: 65ch; }
+.language-switch { display: flex; justify-content: flex-end; gap: 0; margin: .1rem 0 1.6rem; }
+.language-switch a, .language-switch span { padding: .38rem .95rem; border: 1px solid var(--accent); font-size: .86rem; font-weight: 700; text-decoration: none; line-height: 1.4; }
+.language-switch :first-child { border-radius: 999px 0 0 999px; }
+.language-switch :last-child { border-radius: 0 999px 999px 0; border-left: 0; }
+.language-switch span { color: #fff; background: var(--accent); }
+.language-switch a:hover { background: #e8f2f4; }
+@media (min-width: 1000px) { .language-switch { position: fixed; top: .55rem; right: 280px; z-index: 1100; margin: 0; } }
+.home-hero { display: flex; align-items: center; gap: 1.8rem; margin: .5rem 0 2rem; }
+.home-portrait { width: 136px; height: 158px; flex: 0 0 136px; object-fit: cover; object-position: center top; border-radius: 8px; border: 1px solid var(--line); background: #eef3f3; }
+.home-name { font-size: clamp(1.65rem, 3vw, 2.35rem); border: 0; padding: 0; margin: .15rem 0 .3rem; }
+.home-name rt { font-size: .45em; font-weight: 500; letter-spacing: .05em; }
+.home-name .roman { display: block; font-size: .56em; font-weight: 550; color: var(--muted); margin-top: .3rem; }
+.profile-card { padding: 1.35rem 1.55rem; margin: 2rem 0; background: #f6f9fa; border-left: 3px solid var(--accent); }
+.profile-card p { margin: 0 0 .45rem; }
+.profile-card p:last-child { margin-bottom: 0; }
+.quick-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin: 1.6rem 0 2.5rem; }
+.quick-links > p { display: contents; }
+.quick-links a { display: flex; align-items: center; min-height: 76px; border: 1px solid #b7d1d7; border-radius: 9px; padding: 1rem 1.2rem; text-decoration: none; font-size: 1.07rem; font-weight: 720; background: #f4f9fa; box-shadow: 0 2px 4px rgba(15, 62, 70, .04); }
+.quick-links a::after { content: "↗"; margin-left: auto; font-size: 1.25rem; }
+.quick-links a:hover { border-color: var(--accent); color: var(--accent-dark); background: #eaf4f5; transform: translateY(-1px); }
+.small-note { color: var(--muted); font-size: .9rem; }
+@media (max-width: 800px) { body { padding-left: 0; } .site-sidebar { position: sticky; top: 55px; width: 100%; height: auto; flex-direction: row; overflow-x: auto; padding: .35rem .8rem; white-space: nowrap; border-right: 0; border-bottom: 1px solid var(--line); } .sidebar-label { display: none; } .site-sidebar a { flex: 0 0 auto; font-size: .83rem; } .content { padding-top: .8rem; } }
+@media (max-width: 580px) { .home-hero { gap: 1rem; align-items: flex-start; } .home-portrait { width: 104px; height: 124px; flex-basis: 104px; } .home-name { font-size: 1.5rem; } .quick-links { grid-template-columns: 1fr; } .quick-links a { min-height: 66px; } .profile-card { padding: 1rem; } .navbar-nav a[href^="https://researchmap.jp/"]::before { width: 110px; } }

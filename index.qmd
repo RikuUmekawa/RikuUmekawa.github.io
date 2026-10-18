@@ -1,0 +1,27 @@
+---
+title: "プロフィール"
+---
+
+{{< include content/sidebar-ja.md >}}
+
+<div class="language-switch" role="group" aria-label="言語切替"><span aria-current="page">日本語</span><a href="/en/index.html" lang="en">English</a></div>
+
+<div class="home-hero">
+<img class="home-portrait" src="assets/images/umekawa_pic.png" alt="うめかわ りく（Riku UMEKAWA）の顔写真" width="136" height="158">
+<div>
+<p class="eyebrow">Research profile</p>
+<h2 class="home-name"><ruby>梅川璃空<rt>うめかわ りく</rt></ruby><span class="roman">(Riku UMEKAWA)</span></h2>
+<p class="lead">視覚・知覚の発達を研究しています。</p>
+</div>
+</div>
+
+
+{{< include content/about-ja.md >}}
+
+{{< include generated/summary-ja.md >}}
+
+<div class="quick-links">
+<a href="research.qmd">研究内容</a><a href="publications.qmd">論文</a><a href="presentations.qmd">学会発表</a><a href="funding.qmd">研究費・フェローシップ</a><a href="cv.qmd">CV</a>
+</div>
+
+{{< include generated/profile-ja.md >}}
