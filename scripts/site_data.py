@@ -154,10 +154,21 @@ def translate_meeting(name: str, year: int, rows: list[dict], notices: list[str]
     return translated
 
 
-def fetch() -> dict:
+def fetch(*, refresh_researchmap: bool = False) -> dict:
     notices = []
-    rm = json_request(RM)
-    graph = categories(rm)
+    if refresh_researchmap:
+        records = fetch_researchmap()
+    else:
+        saved = json.loads(DATA.read_text(encoding="utf-8"))
+        records = {key: saved[key] for key in ("profile", "projects", "fellowships", "awards")}
+        # Legacy snapshots used a single timestamp for all sources.
+        records["researchmap_updated"] = saved.get("researchmap_updated", saved["updated"])
+        print("Using saved researchmap records from", records["researchmap_updated"])
+    if not records["profile"].get("name", {}).get("ja"):
+        raise ValueError("Missing researchmap profile")
+    if not records["profile"]["email"]:
+        notices.append("researchmap に公開メールがありません")
+
     original = csv_request(PRESENTATIONS)
     translation = csv_request(TRANSLATIONS)
     if not original or "タイトル" not in original[0] or "日時" not in original[0]:
@@ -216,6 +227,24 @@ def fetch() -> dict:
         raise ValueError("ORCID work list unexpectedly empty")
     works.sort(key=lambda item: (item["year"], item["title"]), reverse=True)
 
+    return {
+        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        **records,
+        "publications": works,
+        "presentations": presentations,
+        "notices": sorted(set(notices)),
+        "source_counts": {
+            "sheet_rows": len(original),
+            "presentations": len(presentations),
+            "english_presentations": sum(p["english_title"] for p in presentations),
+            "orcid_works": len(works),
+        },
+    }
+
+
+def fetch_researchmap() -> dict:
+    rm = json_request(RM)
+    graph = categories(rm)
     profile = {
         "name": {code: clean(lang(rm.get("family_name"), code) + lang(rm.get("given_name"), code)) if code == "ja" else clean(lang(rm.get("given_name"), code) + " " + lang(rm.get("family_name"), code)) for code in ("ja", "en")},
         "name_kana": clean(lang(rm.get("family_name"), "ja-Kana") + " " + lang(rm.get("given_name"), "ja-Kana")),
@@ -227,8 +256,6 @@ def fetch() -> dict:
         "interests": {code: [lang(item.get("keyword"), code) for item in graph.get("research_interests", []) if lang(item.get("keyword"), code)] for code in ("ja", "en")},
         "areas": {code: [lang(item.get("research_field"), code) for item in graph.get("research_areas", []) if lang(item.get("research_field"), code)] for code in ("ja", "en")},
     }
-    if not profile["email"]:
-        notices.append("researchmap に公開メールがありません")
     projects = []
     for item in graph.get("research_projects", []):
         projects.append({"from": item.get("from_date", ""), "to": item.get("to_date", ""), **{field: {code: lang(item.get(source), code) for code in ("ja", "en")} for field, source in (("title", "research_project_title"), ("system", "system_name"), ("organization", "offer_organization"))}})
@@ -242,7 +269,13 @@ def fetch() -> dict:
         if any(names[code] and names[code] == project["system"][code] for project in projects for code in ("ja", "en")):
             continue  # This award is already listed as a funded research project.
         awards.append({"date": item.get("award_date", ""), "name": names, "organization": {code: lang(item.get("association"), code) for code in ("ja", "en")}})
-    return {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "profile": profile, "publications": works, "presentations": presentations, "projects": projects, "fellowships": fellowships, "awards": awards, "notices": sorted(set(notices)), "source_counts": {"sheet_rows": len(original), "presentations": len(presentations), "english_presentations": sum(p["english_title"] for p in presentations), "orcid_works": len(works)}}
+    return {
+        "researchmap_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "profile": profile,
+        "projects": projects,
+        "fellowships": fellowships,
+        "awards": awards,
+    }
 
 
 def write_atomic(path: Path, text: str):
@@ -374,9 +407,13 @@ def render(data: dict):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("refresh", "render"))
+    parser.add_argument("--refresh-researchmap", action="store_true",
+                        help="Also fetch researchmap from a registered network")
     args = parser.parse_args()
+    if args.refresh_researchmap and args.mode != "refresh":
+        parser.error("--refresh-researchmap requires refresh")
     if args.mode == "refresh":
-        data = fetch()  # Failure leaves the previous committed snapshot intact.
+        data = fetch(refresh_researchmap=args.refresh_researchmap)
         write_atomic(DATA, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     else:
         data = json.loads(DATA.read_text(encoding="utf-8"))

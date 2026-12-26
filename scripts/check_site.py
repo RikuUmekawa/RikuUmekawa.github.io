@@ -10,9 +10,12 @@ from site_data import is_english_title, ordinal, translate_meeting
 
 data = json.loads((ROOT / "data" / "public.json").read_text(encoding="utf-8"))
 presentations = data["presentations"]
-assert len(presentations) == 20
-assert sum(p["english_title"] for p in presentations) == 7
-assert sum(p["english_title"] and "ヒト脳マッピング" in p["meeting"] for p in presentations) == 2
+counts = data["source_counts"]
+assert len(presentations) == counts["presentations"] > 0
+english_count = sum(p["english_title"] for p in presentations)
+assert english_count == counts["english_presentations"]
+assert all(p["english_title"] == is_english_title(p["title"]) for p in presentations)
+assert len(data["publications"]) == counts["orcid_works"] > 0
 assert not is_english_title("乳児のImplied motion順応におけるERP反応")
 assert is_english_title("Measuring brain activity in awake infants using fMRI")
 assert ordinal(1) == "1st" and ordinal(2) == "2nd" and ordinal(3) == "3rd"
@@ -30,7 +33,7 @@ assert translate_meeting("日本赤ちゃん学会第24回学術集会", 2024, t
 changed = [dict(translations[0], ENG="The 45th Meeting of the Japanese Psychonomic Society")]
 assert translate_meeting("日本基礎心理学会第43回大会", 2024, changed, notices) == "The 43rd Meeting of the Japanese Psychonomic Society"
 assert not any(x in json.dumps(data, ensure_ascii=False) for x in ("支出資金", "諸経費", "減額後諸経費"))
-for language, expected in (("ja", 20), ("en", 7)):
+for language, expected in (("ja", len(presentations)), ("en", english_count)):
     lines = (ROOT / "generated" / f"presentations-{language}.md").read_text(encoding="utf-8").splitlines()
     assert sum(line.startswith("- ") and ("[Conference presentation]" in line or "［学会発表］" in line) for line in lines) == expected
     assert (ROOT / "_site" / "downloads" / f"cv-{language}.pdf").is_file()
@@ -38,26 +41,39 @@ for page in ("index.html", "en/index.html", "presentations.html", "en/presentati
     assert (ROOT / "_site" / page).is_file()
 
 
-class Text(HTMLParser):
+class PresentationTitles(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.parts = []
+        self.titles = []
+        self.in_item = False
+        self.in_title = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "li":
+            self.in_item = True
+        elif tag == "em" and self.in_item:
+            self.in_title = True
+            self.titles.append("")
+
+    def handle_endtag(self, tag):
+        if tag == "em":
+            self.in_title = False
+        elif tag == "li":
+            self.in_item = False
 
     def handle_data(self, part):
-        self.parts.append(part)
+        if self.in_title:
+            self.titles[-1] += part
 
 
 for language in ("ja", "en"):
     page = ROOT / "_site" / ("presentations.html" if language == "ja" else "en/presentations.html")
-    parser = Text()
-    parser.feed(page.read_text(encoding="utf-8"))
-    text = " ".join(parser.parts)
-    for record in presentations:
-        if language == "ja" or record["english_title"]:
-            assert record["title"] in text, record["title"]
-        else:
-            assert record["title"] not in text, record["title"]
     html = page.read_text(encoding="utf-8")
+    parser = PresentationTitles()
+    parser.feed(html)
+    # A title can also appear as a substring of another entry or a venue.
+    expected = [p["title"] for p in presentations if language == "ja" or p["english_title"]]
+    assert parser.titles == expected, f"Presentation titles or order changed: {language}"
     assert 'class="site-sidebar"' in html
     assert 'class="language-switch"' in html
     target = '/en/presentations.html' if language == 'ja' else '/presentations.html'
@@ -68,4 +84,4 @@ for page in ("index.html", "en/index.html"):
 assert "<ruby>梅川璃空<rt>うめかわ りく</rt></ruby>" in (ROOT / "_site" / "index.html").read_text(encoding="utf-8")
 for asset in ("images/umekawa_pic.png", "brands/orcid.svg", "brands/researchmap-logo.gif"):
     assert (ROOT / "_site" / "assets" / asset).is_file()
-print("Checks passed: 20 Japanese presentations, 7 English presentations, translations, privacy and outputs")
+print(f"Checks passed: {len(presentations)} presentations on JA site, {english_count} on EN site, translations, privacy and outputs")

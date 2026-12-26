@@ -1,6 +1,6 @@
 # 梅川璃空（うめかわ りく）(Riku UMEKAWA) — 研究者個人サイト
 
-Quartoで日英のサイトとCV（Web・PDF）を作り、GitHub Pagesで公開する構成です。公開前のローカル確認用に作成しています。現時点ではGitHubへアップロードしていません。
+Quartoで日英のサイトとCV（Web・PDF）を作り、GitHub Pagesで公開しています。
 
 ## 最初の準備
 
@@ -23,7 +23,7 @@ Pythonパッケージの追加インストールは不要です。`.tools/` と 
 | 論文 | ORCIDの公開記録（DOIの書誌情報はCrossrefで照合） |
 | 学会発表 | Googleスプレッドシートの `Conferences` タブ |
 | 大会名の英語表記 | 同じスプレッドシートの `NameTranslation` タブ |
-| 所属・メール・学歴・研究費など | researchmapの公開記録 |
+| 所属・メール・学歴・研究費・受賞歴など | `data/public.json` の保存済み公開情報（手動更新） |
 
 `generated/` は生成ファイルです。直接編集すると次回生成時に上書きされます。文章の編集には `content/` を使ってください。researchmapから取得したプロフィールの短い要約は `generated/summary-*.md` に生成されます。初稿の紹介文は手修正を保持するため自動更新しません。
 
@@ -39,7 +39,11 @@ python scripts/preview_site.py
 
 プレビューは `http://localhost:4322/` で開きます。起動したターミナルを閉じるとプレビューも停止するため、その場合は `python scripts/preview_site.py` を再実行してください。停止はターミナルで `Ctrl+C` です。VS Codeの「タスクの実行」から同じ操作も選べます。ネットワークがない場合は更新コマンドを省略し、コミット済みの `data/public.json` からビルドできます。
 
-更新処理は公開APIとCSVを取得し、公開に使う項目だけを `data/public.json` に保存します。発表一覧の生CSVと経費列は保存しません。いずれかの取得・検証に失敗した場合は失敗として終了し、既存スナップショットと公開済みサイトは保持されます。`NOTICE` 行は大会名の表記など、確認が必要な点です。
+通常の更新では、発表と大会名をGoogleスプレッドシートから、論文をORCIDとCrossrefから取得します。発表一覧の生CSVと経費列は保存しません。取得・検証に失敗した場合は既存の公開サイトを保持します。`NOTICE` 行は大会名の表記など、確認が必要な点です。
+
+[researchmapのAPI接続制限](https://researchmap.jp/blogs/blog_entries/view/515443/aa49a13e16adbab0824b2b779a4f5ac0?frame_id=1028063)に対応し、通常の更新とGitHub Actionsではresearchmapへの接続を行いません。`data/public.json` の `profile`、`projects`、`fellowships`、`awards` がそのまま公開されます。所属・連絡先の変更や非公開化も自動では反映されないため、これらの項目を編集し、ビルドと確認後に変更をコミットしてください。GitHub Actionsで取得したデータはリポジトリには書き戻されません。
+
+researchmap APIの利用申請が済み、登録済みIPから接続できる場合に限り、`python scripts/site_data.py refresh --refresh-researchmap` で上記4項目も取得し直せます。手動編集した内容も置き換わるため、公開前に差分を確認してください。`researchmap_updated` は最後にresearchmapから取得した日時です。
 
 発表は「タイトル」列がある行を日本語サイト・CVにすべて載せます。英語サイト・CVには元の題名が英語の行だけを載せます。国内開催でも英語題名なら英語版に載ります。公開発表一覧の `日時` を使って年と順序を決めています。英語版の日本語大会名は毎回 `NameTranslation` の基本表記から変換します。
 
